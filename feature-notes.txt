@@ -4,3 +4,5 @@ Deployment Notes
 2. Verify application service.
 3. Check application logs.
 4. Verify application availability.
+
+deployment_status = testing
