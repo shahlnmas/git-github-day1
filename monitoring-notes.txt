@@ -1,0 +1,6 @@
+Server Monitoring
+
+1. Check CPU usage.
+2. Check memory usage.
+3. Check disk usage.
+4. Check service status.
