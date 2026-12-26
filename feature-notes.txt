@@ -5,7 +5,11 @@ Deployment Notes
 3. Check application logs.
 4. Verify application availability.
 
+<<<<<<< HEAD
 
 
 deployment_status = stable
 
+=======
+ testing_status = completed
+>>>>>>> feature-notes
