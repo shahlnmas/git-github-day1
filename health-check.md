@@ -1,3 +1,11 @@
+## HTTP Response Verification
+
+Use an HTTP request to verify that the application
+responds successfully.
+
+A successful response usually indicates that
+the application is reachable.
+
 # Application Health Check
 
 ## Purpose
