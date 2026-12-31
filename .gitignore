@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.swp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+.idea/
